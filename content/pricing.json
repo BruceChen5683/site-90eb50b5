@@ -7,14 +7,7 @@
     {
       "label": "Draft a free visit brief",
       "href": "/",
-      "primary": false
-    },
-    {
-      "label": "Buy Brief Review",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "brief-review"
+      "primary": true
     }
   ],
   "sections": [

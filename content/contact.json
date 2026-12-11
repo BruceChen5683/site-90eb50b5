@@ -1,0 +1,59 @@
+{
+  "title": "Contact Factory Visit Desk",
+  "description": "Use the message form to report a visit brief problem, ask about a purchase or make a privacy request.",
+  "h1": "Contact Factory Visit Desk",
+  "heroText": "Factory Visit Desk is an independent site run by its owner. Use the form to send a message with an email address where you can receive a reply. There is no set reply time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to include",
+      "body": "Keep factory details out of your message unless they are needed to explain the issue.",
+      "items": [
+        {
+          "title": "A brief or download problem",
+          "body": "Tell us what you entered, what you expected and what happened instead. A made-up example that reproduces the problem is enough. Include your browser and device."
+        },
+        {
+          "title": "A feature request",
+          "body": "Tell us what you needed to do with the brief and what you had to do by hand."
+        },
+        {
+          "title": "A purchase question",
+          "body": "Include your order reference and what you need help with. Do not send card details. See the [refund policy](/refund/) for refund terms."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Tell us what information the request concerns and what you want done with it. See the [privacy policy](/privacy/) for how the site handles information."
+        }
+      ]
+    },
+    {
+      "id": "support-boundary",
+      "title": "What we cannot handle",
+      "body": "We cannot schedule a factory visit, contact a supplier for you or advise you on whether to pay a deposit."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

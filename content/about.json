@@ -1,0 +1,42 @@
+{
+  "title": "About Factory Visit Desk",
+  "description": "See who runs Factory Visit Desk, how a visit brief is prepared and where the tool stops.",
+  "h1": "About Factory Visit Desk",
+  "heroText": "Factory Visit Desk helps buyers brief the person who will visit a supplier’s factory before a payment decision.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How briefs are made",
+      "body": "The [free visit brief tool](/) uses your address, questions, evidence choices and payment deadline with time zone. Your browser prepares a downloadable brief with evidence requests and follow-up actions for each question."
+    },
+    {
+      "id": "boundaries",
+      "title": "What a brief cannot verify",
+      "body": "A brief is not a sample report from a completed visit. Keep supplier statements separate from what the visitor sees, and mark anything they could not check as not confirmed."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs the site",
+      "body": "Factory Visit Desk is an independent site run by its owner. Use the [contact form for brief questions](/contact/) and describe what you were trying to document."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

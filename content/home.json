@@ -1,0 +1,155 @@
+{
+  "title": "China Supplier Verification: Free Visit Brief | Factory Visit Desk",
+  "description": "Prepare for China supplier verification with a free visit brief. Turn one factory address, your questions and a deposit deadline into a brief you can share.",
+  "h1": "China Supplier Verification Visit Brief",
+  "heroText": "Prepare for China supplier verification with a brief for the person visiting your prospective supplier. Use one factory address, your supplier questions and a payment deadline with time zone. Preview and download your brief for free in your browser without signing in.",
+  "ctas": [
+    {
+      "label": "Build my visit brief",
+      "href": "/#visit-brief",
+      "primary": true
+    },
+    {
+      "label": "See a worked example",
+      "href": "/#visit-outcomes",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "scope",
+      "title": "What belongs in scope",
+      "body": "Start with the question that would change what you do before paying. Ask for an answer someone could tie to the specific workshop, line or record involved.",
+      "items": [
+        {
+          "title": "Check the legal entity",
+          "body": "[China Checkup’s company registration report](https://www.chinacheckup.com/product/china-essential-verification) lists legal name, legal representative and registered address among its fields, but some details may be unavailable (read 2026-12-11). A registered address does not establish where your order would be made."
+        },
+        {
+          "title": "Ask about your order",
+          "body": "Instead of asking if the supplier is a real factory, ask which steps for your part are done at the proposed site. Name the part and process so the visitor knows what to look for."
+        },
+        {
+          "title": "Confirm site access",
+          "body": "Ask the host which areas a visitor may enter and what may be photographed or copied. A site tour may not include the workshop or records your question depends on."
+        },
+        {
+          "title": "Recognize a broader job",
+          "body": "If you need an assessment that spans production capability and quality controls, [V-Trust’s supplier evaluation](https://www.v-trust.com/en/our-services/supplier-evaluation) describes factory audits covering both (read 2026-12-11)."
+        }
+      ]
+    },
+    {
+      "id": "visit-outcomes",
+      "title": "What counts as evidence",
+      "body": "The brief pairs each question with an evidence request and a follow-up action. Evidence choices are optional; the brief is a plan, not a report of findings.",
+      "steps": [
+        {
+          "title": "Start with a question",
+          "body": "Simulated example: a buyer asks whether the mounting brackets for a proposed order will be powder-coated at the assembly site. They ask the visitor to see the coating line and request a job-specific production record, if the factory permits it."
+        },
+        {
+          "title": "Record what was seen",
+          "body": "Under onsite observations, the visitor notes that a coating booth was present but idle. That observation describes the visit; it does not show that the booth can handle the buyer’s parts or that it will be used for the order."
+        },
+        {
+          "title": "Separate a verbal answer",
+          "body": "The host says the brackets will be coated there. Record who said it and whether they gave a production date. That distinction lets the buyer follow up on a specific schedule rather than a general assurance."
+        },
+        {
+          "title": "Leave the gap visible",
+          "body": "Without a record tied to the proposed order, the coating location remains not confirmed. Ask the supplier to identify the coating site in writing and note who will check the reply before it goes to the person approving payment."
+        }
+      ]
+    },
+    {
+      "id": "brief-review",
+      "title": "Brief Review",
+      "body": "Get English notes on evidence requests that may not answer your questions, handoffs that need a named person, and follow-ups that may not fit your timetable."
+    },
+    {
+      "id": "return-to-brief",
+      "title": "Put your questions in writing",
+      "body": "Start with the question your supplier’s last reply left open."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the deposit deadline the same as the visit date?",
+      "answer": "No. Use the date, time and time zone when payment is due. Agree separately on when findings need to be handed back so the person approving payment has time to read them and ask for anything missing."
+    },
+    {
+      "question": "Who should receive the downloaded brief?",
+      "answer": "Give it to the person you have asked to go to the factory, such as a local colleague. Share only the material they need for the visit. See [how to handle your brief](/privacy/) before forwarding it outside your organization."
+    },
+    {
+      "question": "Can I get a factory visit quote here?",
+      "answer": "No. Factory Visit Desk does not arrange factory visits. The [visit quotes page](/pricing/) explains the difference between reviewing your brief and paying someone to go to the site."
+    },
+    {
+      "question": "Who runs Factory Visit Desk?",
+      "answer": "Factory Visit Desk is an independent site run by its owner. See [why the site exists](/about/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Factory Visit Desk",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Factory Visit Desk",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "description": "Prepare and download a supplier visit brief.",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the deposit deadline the same as the visit date?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Use the date, time and time zone when payment is due. Agree separately on when findings need to be handed back so the person approving payment has time to read them and ask for anything missing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who should receive the downloaded brief?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Give it to the person you have asked to go to the factory, such as a local colleague. Share only the material they need for the visit. See how to handle your brief before forwarding it outside your organization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a factory visit quote here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Factory Visit Desk does not arrange factory visits. The visit quotes page explains the difference between reviewing your brief and paying someone to go to the site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs Factory Visit Desk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Factory Visit Desk is an independent site run by its owner. See why the site exists."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

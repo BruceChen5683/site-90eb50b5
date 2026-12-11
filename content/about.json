@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "method",
-      "title": "How briefs are made",
-      "body": "The [free visit brief tool](/) uses your address, questions, evidence choices and payment deadline with time zone. Your browser prepares a downloadable brief with evidence requests and follow-up actions for each question."
+      "title": "How a question becomes a visit instruction",
+      "body": "In the [free visit brief tool](/), give the factory address as your visitor will need it. Put each question on a separate line. If you need to see a process rather than hear an explanation, open More options and choose the evidence to request for that question. The downloadable text keeps your wording alongside the request and its follow-up."
     },
     {
       "id": "boundaries",
-      "title": "What a brief cannot verify",
-      "body": "A brief is not a sample report from a completed visit. Keep supplier statements separate from what the visitor sees, and mark anything they could not check as not confirmed."
+      "title": "A plan for a visit, not proof of one",
+      "body": "A buyer can supply a registered name or a credit code without knowing whether it belongs to the workshop at the proposed address. The brief marks those details as unverified. Use the payment deadline and UTC offset to tell the visitor when you need their observations back; a date in the brief does not confirm an appointment."
     },
     {
       "id": "owner",
-      "title": "Who runs the site",
-      "body": "Factory Visit Desk is an independent site run by its owner. Use the [contact form for brief questions](/contact/) and describe what you were trying to document."
+      "title": "Who runs the desk",
+      "body": "Factory Visit Desk is independently run by its owner. To discuss a visit, send the proposed address, questions and deadline through the [contact form](/contact/). A visit needs a separate quote and agreement on access, scope and the service fee."
     }
   ],
   "schema": {

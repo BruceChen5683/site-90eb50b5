@@ -13,23 +13,23 @@
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your option",
-      "body": "Start with the draft you intend to send to your visitor.",
+      "title": "Draft or review",
+      "body": "You can prepare the full brief now without paying. A review concerns the written questions, not conditions inside the factory.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Prepare a visit brief for one factory address, preview it locally and download it."
+          "body": "$0. Write the address and questions, set the payment deadline and choose what your visitor should request. Preview the complete brief and download it as plain text."
         },
         {
           "title": "Brief Review",
-          "body": "$39.99 once. One review per purchase: one site per brief, up to five questions. Get feedback on evidence requests and follow-up actions."
+          "body": "$39.99 once. Feedback on the evidence and follow-up you ask for at one site, covering up to five questions. No factory visit is included."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "What each option delivers",
-      "body": "Compare what you take into the visit.",
+      "body": "The distinction is who checks your instructions before you hand them to the visitor.",
       "table": {
         "caption": "Deliverables by option",
         "columns": [
@@ -57,26 +57,26 @@
     },
     {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "Keep your order reference for billing support."
+      "title": "Visit fees and billing",
+      "body": "The fee for someone to go to the factory is quoted separately for the address and scope you give."
     }
   ],
   "faq": [
     {
-      "question": "Does payment book a factory visit?",
-      "answer": "No. Ask your chosen visitor for a separate China factory visit quote. Share the address, access restrictions and any production process you need them to see."
+      "question": "How do I request a factory visit price?",
+      "answer": "Create a free brief, then choose Get a factory visit quote. Check the message and send it with a reply email. Tell the desk about access restrictions and any process that must be running during the visit."
     },
     {
-      "question": "Do I need to cancel a subscription?",
-      "answer": "No. The purchase does not renew."
+      "question": "Is Brief Review a subscription?",
+      "answer": "No. Its listed price is for a single review, not a recurring charge. It is not currently on sale."
     },
     {
-      "question": "What if my review is not delivered?",
-      "answer": "Request a refund through the process in the [refund policy](/refund/)."
+      "question": "What if a paid review is not delivered?",
+      "answer": "See the [refund policy](/refund/) and send the order reference so the operator can identify the purchase."
     },
     {
-      "question": "Who can help with a payment problem?",
-      "answer": "Use the [contact form for billing questions](/contact/), without sharing card details."
+      "question": "Can I ask about a charge here?",
+      "answer": "Use the [contact form for billing questions](/contact/). Include the date and reference, but leave out card and bank details."
     }
   ],
   "schema": {

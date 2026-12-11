@@ -7,31 +7,31 @@
   "sections": [
     {
       "id": "message-details",
-      "title": "What to include",
-      "body": "Keep factory details out of your message unless they are needed to explain the issue.",
+      "title": "What to send",
+      "body": "For a quote, include the proposed factory address, the questions you need answered and your payment deadline with its UTC offset. If you came here from the brief, check the details in the message before sending.",
       "items": [
         {
           "title": "A brief or download problem",
-          "body": "Tell us what you entered, what you expected and what happened instead. A made-up example that reproduces the problem is enough. Include your browser and device."
+          "body": "Include the browser, device and the step that failed. Replace supplier details with a made-up address or question if that still shows the problem."
         },
         {
           "title": "A feature request",
-          "body": "Tell us what you needed to do with the brief and what you had to do by hand."
+          "body": "Describe the instruction you wanted to give your visitor and what you had to change in the downloaded text."
         },
         {
-          "title": "A purchase question",
-          "body": "Include your order reference and what you need help with. Do not send card details. See the [refund policy](/refund/) for refund terms."
+          "title": "A billing question",
+          "body": "Give your order reference, not card or bank details. For refund terms, see the [refund policy](/refund/)."
         },
         {
           "title": "A privacy request",
-          "body": "Tell us what information the request concerns and what you want done with it. See the [privacy policy](/privacy/) for how the site handles information."
+          "body": "Say which message or information you mean and what you would like done with it. See the [privacy policy](/privacy/) for how the operator handles requests."
         }
       ]
     },
     {
       "id": "support-boundary",
-      "title": "What we cannot handle",
-      "body": "We cannot schedule a factory visit, contact a supplier for you or advise you on whether to pay a deposit."
+      "title": "An enquiry is not a booking",
+      "body": "Sending the form asks for a reply; it does not confirm a visitor, an appointment or a price. Agree on the visit scope and service fee separately. The decision about paying your supplier remains yours."
     }
   ],
   "schema": {

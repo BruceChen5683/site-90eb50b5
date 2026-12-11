@@ -18,54 +18,54 @@
   "sections": [
     {
       "id": "scope",
-      "title": "What belongs in scope",
-      "body": "Start with the question that would change what you do before paying. Ask for an answer someone could tie to the specific workshop, line or record involved.",
+      "title": "What the visitor needs before setting out",
+      "body": "Use the workshop address the host gave you, including the building and gate. A registered office may be somewhere else. Put each question on its own line so it has its own evidence request in the brief.",
       "items": [
         {
-          "title": "Check the legal entity",
-          "body": "[China Checkup’s company registration report](https://www.chinacheckup.com/product/china-essential-verification) lists legal name, legal representative and registered address among its fields, but some details may be unavailable (read 2026-12-11). A registered address does not establish where your order would be made."
+          "title": "Identify the site",
+          "body": "In More options, add the registered company name, unified social credit code or supplier website if you have it. The brief preserves those details as buyer-supplied and unverified; it does not look them up."
         },
         {
-          "title": "Ask about your order",
-          "body": "Instead of asking if the supplier is a real factory, ask which steps for your part are done at the proposed site. Name the part and process so the visitor knows what to look for."
+          "title": "Name the process",
+          "body": "For an order of mounting brackets, ask which workshop coats your parts. That gives the visitor a place to look and a specific process to ask about."
         },
         {
-          "title": "Confirm site access",
-          "body": "Ask the host which areas a visitor may enter and what may be photographed or copied. A site tour may not include the workshop or records your question depends on."
+          "title": "Check access",
+          "body": "Tell the host which workshop or records you want to see. Ask what can be photographed or copied before anyone makes the trip."
         },
         {
-          "title": "Recognize a broader job",
-          "body": "If you need an assessment that spans production capability and quality controls, [V-Trust’s supplier evaluation](https://www.v-trust.com/en/our-services/supplier-evaluation) describes factory audits covering both (read 2026-12-11)."
+          "title": "Set the deadline",
+          "body": "Enter the date and local time when the deposit is due, then check the UTC offset. Leave enough time for someone to read the answers before releasing payment."
         }
       ]
     },
     {
       "id": "visit-outcomes",
-      "title": "What counts as evidence",
-      "body": "The brief pairs each question with an evidence request and a follow-up action. Evidence choices are optional; the brief is a plan, not a report of findings.",
+      "title": "What counts as evidence?",
+      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. Here is a simulated example, not a report from a factory.",
       "steps": [
         {
-          "title": "Start with a question",
-          "body": "Simulated example: a buyer asks whether the mounting brackets for a proposed order will be powder-coated at the assembly site. They ask the visitor to see the coating line and request a job-specific production record, if the factory permits it."
+          "title": "Ask to see the coating line",
+          "body": "The buyer wants to know whether the brackets will be powder-coated at the address in the brief. Request an onsite observation tied to that workshop, not a photograph of a similar line elsewhere."
         },
         {
-          "title": "Record what was seen",
-          "body": "Under onsite observations, the visitor notes that a coating booth was present but idle. That observation describes the visit; it does not show that the booth can handle the buyer’s parts or that it will be used for the order."
+          "title": "Describe the observation",
+          "body": "Suppose the visitor sees an idle coating booth. Its presence is something they saw; whether it will handle this order is still an open question."
         },
         {
-          "title": "Separate a verbal answer",
-          "body": "The host says the brackets will be coated there. Record who said it and whether they gave a production date. That distinction lets the buyer follow up on a specific schedule rather than a general assurance."
+          "title": "Attribute the answer",
+          "body": "If the production manager says the brackets will be coated there next Tuesday, record who said it. A supplier statement is not an observation of the job."
         },
         {
-          "title": "Leave the gap visible",
-          "body": "Without a record tied to the proposed order, the coating location remains not confirmed. Ask the supplier to identify the coating site in writing and note who will check the reply before it goes to the person approving payment."
+          "title": "Leave a follow-up",
+          "body": "Ask for a production record identifying the order and site. If it is unavailable, note the gap and agree who will check the reply before the deposit decision."
         }
       ]
     },
     {
       "id": "brief-review",
-      "title": "Brief Review",
-      "body": "Get English notes on evidence requests that may not answer your questions, handoffs that need a named person, and follow-ups that may not fit your timetable."
+      "title": "A brief is not a visit report",
+      "body": "Download the complete plain-text brief and send it to the person making the visit. Brief Review concerns the written questions and handoff, not what is actually happening at the site. See [visit quotes and review pricing](/pricing/) for the distinction."
     },
     {
       "id": "return-to-brief",
@@ -76,19 +76,19 @@
   "faq": [
     {
       "question": "Is the deposit deadline the same as the visit date?",
-      "answer": "No. Use the date, time and time zone when payment is due. Agree separately on when findings need to be handed back so the person approving payment has time to read them and ask for anything missing."
+      "answer": "No. Enter when payment is due, not when the visitor is expected. Agree separately on a handback time and who needs the findings."
     },
     {
-      "question": "Who should receive the downloaded brief?",
-      "answer": "Give it to the person you have asked to go to the factory, such as a local colleague. Share only the material they need for the visit. See [how to handle your brief](/privacy/) before forwarding it outside your organization."
+      "question": "Who receives the downloaded brief?",
+      "answer": "The text file is saved to your device. You decide who gets a copy. Check for confidential notes before sending it to the host or the person making the visit."
     },
     {
-      "question": "Can I get a factory visit quote here?",
-      "answer": "No. Factory Visit Desk does not arrange factory visits. The [visit quotes page](/pricing/) explains the difference between reviewing your brief and paying someone to go to the site."
+      "question": "How do I ask for a visit quote?",
+      "answer": "Choose Get a factory visit quote below your finished brief. Check the site address, questions and payment timing in the message, add your reply email and send it. Sending an inquiry does not book a visit or charge a fee."
     },
     {
-      "question": "Who runs Factory Visit Desk?",
-      "answer": "Factory Visit Desk is an independent site run by its owner. See [why the site exists](/about/)."
+      "question": "Can I change a question before downloading?",
+      "answer": "Yes. Edit the question in the form, check the evidence choice and create the brief again. An earlier download stays as it was; use the new copy for the handoff."
     }
   ],
   "schema": {

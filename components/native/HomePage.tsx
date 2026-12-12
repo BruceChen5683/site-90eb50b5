@@ -1,0 +1,36 @@
+import type { NativeRouteProps } from './registry';
+import { HeroTool, Section, Closing, Faq, Points, inline } from '../Layout';
+import { SiteHeader, SiteFooter } from '../site/SiteChrome';
+import { VisitBrief } from './VisitBrief';
+import { uiStringsFor } from '../../lib/ui-strings';
+
+export default function HomePage({ route, content, config }: NativeRouteProps) {
+  const t = uiStringsFor(config.language);
+  const sections = content.sections.map((s, i) => {
+    if (i === content.sections.length - 1) {
+      const back = <a href="#visit-brief">{t.runBrief}</a>;
+      return (
+        <div key={s.id}>
+          {content.faq?.length ? <Section title={t.faq}><Faq items={content.faq} /></Section> : null}
+          <Closing id={s.id} title={s.title} line={inline(s.body)} action={back} />
+        </div>
+      );
+    }
+    return (
+      <Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i === 1}>
+        {s.items && <Points items={s.items.map(x => ({ title: x.title, text: x.body }))} />}
+        {s.steps && <Points ordered items={s.steps.map(x => ({ title: x.title, text: x.body }))} />}
+      </Section>
+    );
+  });
+  return (
+    <>
+      <SiteHeader config={config} currentPath={route.path} />
+      <main id="main-content">
+        <HeroTool title={content.h1}><VisitBrief t={t} /></HeroTool>
+        {sections}
+      </main>
+      <SiteFooter config={config} />
+    </>
+  );
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Visit Quotes and Brief Review | Factory Visit Desk",
+  "description": "Compare the free visit brief with a paid Brief Review. See what the review covers before requesting a separate quote for a factory visit.",
+  "h1": "Visit Quotes and Brief Review",
+  "heroText": "Draft your own brief if you know what to ask. Choose a review if you want feedback before you hand the visit scope to someone on the ground.",
+  "ctas": [
+    {
+      "label": "Draft a free visit brief",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Draft or review",
+      "body": "You can prepare the full brief now without paying. A review concerns the written questions, not conditions inside the factory.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Write the address and questions, set the payment deadline and choose what your visitor should request. Preview the complete brief and download it as plain text."
+        },
+        {
+          "title": "Brief Review",
+          "body": "$39.99 once. Feedback on the evidence and follow-up you ask for at one site, covering up to five questions. No factory visit is included."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What each option delivers",
+      "body": "The distinction is who checks your instructions before you hand them to the visitor.",
+      "table": {
+        "caption": "Deliverables by option",
+        "columns": [
+          "Deliverable",
+          "Free",
+          "Brief Review"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Draft to send to your visitor",
+              "Create it yourself",
+              "Submit your draft for feedback"
+            ]
+          },
+          {
+            "cells": [
+              "Feedback on gaps in your questions",
+              "Not included",
+              "Included"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Visit fees and billing",
+      "body": "The fee for someone to go to the factory is quoted separately for the address and scope you give."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I request a factory visit price?",
+      "answer": "Create a free brief, then choose Get a factory visit quote. Check the message and send it with a reply email. Tell the desk about access restrictions and any process that must be running during the visit."
+    },
+    {
+      "question": "Is Brief Review a subscription?",
+      "answer": "No. Its listed price is for a single review, not a recurring charge. It is not currently on sale."
+    },
+    {
+      "question": "What if a paid review is not delivered?",
+      "answer": "See the [refund policy](/refund/) and send the order reference so the operator can identify the purchase."
+    },
+    {
+      "question": "Can I ask about a charge here?",
+      "answer": "Use the [contact form for billing questions](/contact/). Include the date and reference, but leave out card and bank details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Visit quotes",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does payment book a factory visit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Ask your chosen visitor for a separate China factory visit quote. Share the address, access restrictions and any production process you need them to see."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The purchase does not renew."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my review is not delivered?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Request a refund through the process in the refund policy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can help with a payment problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form for billing questions, without sharing card details."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

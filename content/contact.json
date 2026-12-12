@@ -1,0 +1,59 @@
+{
+  "title": "Contact Factory Visit Desk",
+  "description": "Use the message form to report a visit brief problem, ask about a purchase or make a privacy request.",
+  "h1": "Contact Factory Visit Desk",
+  "heroText": "Factory Visit Desk is an independent site run by its owner. Use the form to send a message with an email address where you can receive a reply. There is no set reply time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to send",
+      "body": "For a quote, include the proposed factory address, the questions you need answered and your payment deadline with its UTC offset. If you came here from the brief, check the details in the message before sending.",
+      "items": [
+        {
+          "title": "A brief or download problem",
+          "body": "Include the browser, device and the step that failed. Replace supplier details with a made-up address or question if that still shows the problem."
+        },
+        {
+          "title": "A feature request",
+          "body": "Describe the instruction you wanted to give your visitor and what you had to change in the downloaded text."
+        },
+        {
+          "title": "A billing question",
+          "body": "Give your order reference, not card or bank details. For refund terms, see the [refund policy](/refund/)."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Say which message or information you mean and what you would like done with it. See the [privacy policy](/privacy/) for how the operator handles requests."
+        }
+      ]
+    },
+    {
+      "id": "support-boundary",
+      "title": "An enquiry is not a booking",
+      "body": "Sending the form asks for a reply; it does not confirm a visitor, an appointment or a price. Agree on the visit scope and service fee separately. The decision about paying your supplier remains yours."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      }
+    ]
+  }
+}

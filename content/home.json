@@ -1,0 +1,155 @@
+{
+  "title": "China Supplier Verification & Factory Visits | Factory Visit Desk",
+  "description": "Prepare for China supplier verification with a free visit brief. Turn one factory address, your questions and a deposit deadline into a brief you can share.",
+  "h1": "China supplier verification: We visit your supplier’s factory in China before you pay a deposit.",
+  "heroText": "Prepare for China supplier verification with a brief for the person visiting your prospective supplier. Use one factory address, your supplier questions and a payment deadline with time zone. Preview and download your brief for free in your browser without signing in.",
+  "ctas": [
+    {
+      "label": "Build my visit brief",
+      "href": "/#visit-brief",
+      "primary": true
+    },
+    {
+      "label": "See a worked example",
+      "href": "/#visit-outcomes",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "scope",
+      "title": "What the visitor needs before setting out",
+      "body": "Use the workshop address the host gave you, including the building and gate. A registered office may be somewhere else. Put each question on its own line so it has its own evidence request in the brief.",
+      "items": [
+        {
+          "title": "Identify the site",
+          "body": "In More options, add the registered company name, unified social credit code or supplier website if you have it. The brief preserves those details as buyer-supplied and unverified; it does not look them up."
+        },
+        {
+          "title": "Name the process",
+          "body": "For an order of mounting brackets, ask which workshop coats your parts. That gives the visitor a place to look and a specific process to ask about."
+        },
+        {
+          "title": "Check access",
+          "body": "Tell the host which workshop or records you want to see. Ask what can be photographed or copied before anyone makes the trip."
+        },
+        {
+          "title": "Set the deadline",
+          "body": "Enter the date and local time when the deposit is due, then check the UTC offset. Leave enough time for someone to read the answers before releasing payment."
+        }
+      ]
+    },
+    {
+      "id": "visit-outcomes",
+      "title": "What counts as evidence?",
+      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. Here is a simulated example, not a report from a factory.",
+      "steps": [
+        {
+          "title": "Ask to see the coating line",
+          "body": "The buyer wants to know whether the brackets will be powder-coated at the address in the brief. Request an onsite observation tied to that workshop, not a photograph of a similar line elsewhere."
+        },
+        {
+          "title": "Describe the observation",
+          "body": "Suppose the visitor sees an idle coating booth. Its presence is something they saw; whether it will handle this order is still an open question."
+        },
+        {
+          "title": "Attribute the answer",
+          "body": "If the production manager says the brackets will be coated there next Tuesday, record who said it. A supplier statement is not an observation of the job."
+        },
+        {
+          "title": "Leave a follow-up",
+          "body": "Ask for a production record identifying the order and site. If it is unavailable, note the gap and agree who will check the reply before the deposit decision."
+        }
+      ]
+    },
+    {
+      "id": "brief-review",
+      "title": "A brief is not a visit report",
+      "body": "Download the complete plain-text brief and send it to the person making the visit. Brief Review concerns the written questions and handoff, not what is actually happening at the site. See [visit quotes and review pricing](/pricing/) for the distinction."
+    },
+    {
+      "id": "return-to-brief",
+      "title": "Put your questions in writing",
+      "body": "Start with the question your supplier’s last reply left open."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the deposit deadline the same as the visit date?",
+      "answer": "No. Enter when payment is due, not when the visitor is expected. Agree separately on a handback time and who needs the findings."
+    },
+    {
+      "question": "Who receives the downloaded brief?",
+      "answer": "The text file is saved to your device. You decide who gets a copy. Check for confidential notes before sending it to the host or the person making the visit."
+    },
+    {
+      "question": "How do I ask for a visit quote?",
+      "answer": "Choose Get a factory visit quote below your finished brief. Check the site address, questions and payment timing in the message, add your reply email and send it. Sending an inquiry does not book a visit or charge a fee."
+    },
+    {
+      "question": "Can I change a question before downloading?",
+      "answer": "Yes. Edit the question in the form, check the evidence choice and create the brief again. An earlier download stays as it was; use the new copy for the handoff."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Factory Visit Desk",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Factory Visit Desk",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "description": "Prepare and download a supplier visit brief.",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the deposit deadline the same as the visit date?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Use the date, time and time zone when payment is due. Agree separately on when findings need to be handed back so the person approving payment has time to read them and ask for anything missing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who should receive the downloaded brief?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Give it to the person you have asked to go to the factory, such as a local colleague. Share only the material they need for the visit. See how to handle your brief before forwarding it outside your organization."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a factory visit quote here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Factory Visit Desk does not arrange factory visits. The visit quotes page explains the difference between reviewing your brief and paying someone to go to the site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs Factory Visit Desk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Factory Visit Desk is an independent site run by its owner. See why the site exists."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

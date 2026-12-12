@@ -1,0 +1,848 @@
+{
+  "title": "China Supplier Verification Brief | Factory Visit Desk",
+  "description": "Prepare a brief for one factory visit before you pay a deposit. Turn your factory address, questions and payment deadline into a file you can share.",
+  "brandName": "Factory Visit Desk",
+  "domain": "site-90eb50b5.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "China Supplier Verification: Free Visit Brief | Factory Visit Desk",
+      "description": "Prepare for China supplier verification with a free visit brief. Turn one factory address, your questions and a deposit deadline into a brief you can share.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Visit brief",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "213780305bcecf7dc6ff8e8d0e0c762960e8be8ca0e3722dda46ce091b071711",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:a5e0242d3d5b2d7e6291f0fc0e5e20422520ea175b8097bf1794b2dfd954b065",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Visit Quotes and Brief Review | Factory Visit Desk",
+      "description": "Compare the free visit brief with a paid Brief Review. See what the review covers before requesting a separate quote for a factory visit.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Visit quotes",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "b83045a30a8aa956953b152f88bf34806743552ebb7ebd33a54632abee611394",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:e3f0b512dceb489c264535b7338f014a008a84333886af46eae20b31d3c85833",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About Factory Visit Desk",
+      "description": "See who runs Factory Visit Desk, how a visit brief is prepared and where the tool stops.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fc76b961aabe2ab1033ce5be46a70b15f254d6f7d177a47cf5a960a9e1a487c4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:45311c3628340aaa0ed347f4d362647f4fc0c6af706ab8453776ee2bcaeda05d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Factory Visit Desk",
+      "description": "Use the message form to report a visit brief problem, ask about a purchase or make a privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cf436e8d41ac02418ddf9a88b77c73ef00ddd4364180469bc3ae00c44a834ce9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:0d752767ea34afdee1fa4448ab130c439a5bc0419f917a7182f420b8d282cc1b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy | Factory Visit Desk",
+      "description": "See what stays in your browser and what you share when you ask for a review or send a message.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "75a0f1682da45dfa02df1a2b84f21b3e9f15370ffbe56329db9124a7cf113d51",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:16d3d3a9cd46e5e26659ca33cba121718c51f7ccd074d3c9fe4f46a6dcacad74",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Factory Visit Desk",
+      "description": "Read the terms for preparing and sharing visit briefs and using review feedback in a supplier decision.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d8fdbcf559165d6f8b75a81552480a66218f915f03c259b2a24b346f7b8e7508",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:763e53f9486616fe1828609c6f12420bf21894646492fcc7bb70b4046dc80d43",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies and Browser Data | Factory Visit Desk",
+      "description": "Learn how to manage site data in your browser and remove downloaded copies of a visit brief.",
+      "index": false,
+      "canonical": "/https://site.example/cookies/",
+      "navLabel": "Cookies and Browser Data | Factory Visit Desk",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8f8575d4139c3e5a746b6c87273a23ea8dd16ad6f0fb07453eddca19469933fa",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:88415e198de1cd0f286eea02473a78947828a3af58edb4fbec8a538ce982b58a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy | Factory Visit Desk",
+      "description": "Find out what to do if your paid brief review is not delivered or you spot a duplicate charge.",
+      "index": false,
+      "canonical": "/https://site.example/refund/",
+      "navLabel": "Refund Policy | Factory Visit Desk",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a38fb3ad8ed6c3957374356ff408cd0af68088772d1dd5713e9482d6d8b8541a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c4d101346affe495e2231170fe9e1822fa2fb69dfad130e54e6a5f8f0a9285ef",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Visit brief",
+      "href": "/"
+    },
+    {
+      "label": "Visit quotes",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#edf3f4",
+    "surface": "#ffffff",
+    "text": "#152f38",
+    "accent": "#07586a",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.32,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#edf3f4",
+      "surface": "#ffffff",
+      "text": "#152f38",
+      "accent": "#07586a",
+      "secondary": "#bedfe4",
+      "gradient": {
+        "angle": 195,
+        "from": "#d1e0e3",
+        "to": "#a8c5cb"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Maven Pro', sans-serif"
+    },
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.85,
+        "group": 1,
+        "section": 1.1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "What needs checking before payment?",
+      "lede": "Turn your factory address, questions and payment deadline into a visit brief you can hand to a colleague."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "Evidence and follow-up handoff",
+              "capability": "visit-brief"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "steps",
+          "source": "visit-outcomes"
+        },
+        {
+          "type": "prose",
+          "source": "brief-review"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "return-to-brief"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "method"
+          },
+          {
+            "type": "prose",
+            "source": "boundaries"
+          },
+          {
+            "type": "actions",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "Working message form with delivery status",
+            "source": "message-details"
+          },
+          {
+            "type": "prose",
+            "source": "support-boundary"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "downloads"
+          },
+          {
+            "type": "prose",
+            "source": "submissions"
+          },
+          {
+            "type": "prose",
+            "source": "requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "permission"
+          },
+          {
+            "type": "prose",
+            "source": "decisions"
+          },
+          {
+            "type": "prose",
+            "source": "orders"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "settings"
+          },
+          {
+            "type": "prose",
+            "source": "copies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "request"
+          },
+          {
+            "type": "actions",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "Evidence and follow-up handoff",
+                "capability": "visit-brief"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "steps",
+            "source": "visit-outcomes"
+          },
+          {
+            "type": "prose",
+            "source": "brief-review"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "return-to-brief"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "visit-brief",
+      "title": "Visit brief",
+      "jtbd": "Turn one factory address, supplier questions, optional evidence choices and a payment deadline with time zone into a locally previewed, downloadable visit brief with per-question evidence requests and follow-up actions.",
+      "inputs": [
+        {
+          "id": "address",
+          "kind": "text",
+          "label": "Factory address",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "Multiline workshop address in original script"
+          }
+        },
+        {
+          "id": "questions",
+          "kind": "text",
+          "label": "Supplier questions",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "One purchasing question per line"
+          }
+        },
+        {
+          "id": "deadline",
+          "kind": "text",
+          "label": "Payment deadline",
+          "required": true
+        },
+        {
+          "id": "offset",
+          "kind": "text",
+          "label": "Time zone offset",
+          "required": true
+        },
+        {
+          "id": "evidence",
+          "kind": "select",
+          "label": "Evidence request",
+          "options": [
+            {
+              "value": "pending",
+              "label": "To confirm"
+            },
+            {
+              "value": "onsite",
+              "label": "See onsite"
+            },
+            {
+              "value": "statement",
+              "label": "Ask the host"
+            },
+            {
+              "value": "document",
+              "label": "Compare records"
+            }
+          ]
+        },
+        {
+          "id": "entity",
+          "kind": "text",
+          "label": "Registered name"
+        },
+        {
+          "id": "uscc",
+          "kind": "text",
+          "label": "Unified social credit code"
+        },
+        {
+          "id": "website",
+          "kind": "text",
+          "label": "Website"
+        },
+        {
+          "id": "material",
+          "kind": "text",
+          "label": "Material to request"
+        }
+      ],
+      "output": {
+        "label": "Visit brief",
+        "description": "Original address, offset deadline, ordered questions with separate evidence request and follow-up; optional identifiers marked buyer-supplied and unverified. Unvisited, not booked. Agree a return time"
+      },
+      "acceptance": [
+        {
+          "id": "missing-evidence",
+          "given": {
+            "address": "Building B\n18 Binjiang Road, Ningbo",
+            "questions": "Which line coats the brackets?",
+            "deadline": "2027-05-21T16:00",
+            "offset": "+08:00"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Which line coats the brackets?"
+            },
+            {
+              "kind": "contains",
+              "value": "+08:00"
+            },
+            {
+              "kind": "contains",
+              "value": "To confirm"
+            },
+            {
+              "kind": "contains",
+              "value": "Agree who will check"
+            }
+          ]
+        },
+        {
+          "id": "observation",
+          "given": {
+            "address": "Workshop 4, Ningbo",
+            "questions": "Can the visitor see the curing oven?",
+            "deadline": "2027-06-04T09:30",
+            "offset": "-04:00",
+            "evidence": "onsite"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "See onsite"
+            },
+            {
+              "kind": "contains",
+              "value": "If not visible, record why"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Your draft stays in this browser unless you choose to share it."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn one factory address, supplier questions, optional evidence choices and a payment deadline with time zone into a locally previewed, downloadable visit brief with per-question evidence requests and follow-up actions."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "none",
+    "requiresConsent": true
+  },
+  "demandSelectionHash": null,
+  "assetPlan": [
+    {
+      "path": "/images/entities/draft-to-send-to-your-visitor.svg",
+      "subject": "Draft to send to your visitor",
+      "purpose": "",
+      "alt": "Draft to send to your visitor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Draft to send to your visitor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/feedback-on-gaps-in-your-questions.svg",
+      "subject": "Feedback on gaps in your questions",
+      "purpose": "",
+      "alt": "Feedback on gaps in your questions",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Feedback on gaps in your questions",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#EDF3F4;--surface:#FFFFFF;--text:#152F38;--accent:#07586A;--on-accent:#FFFFFF;--line:#617780;--radius:8px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'Maven Pro',sans-serif}.ss-hero{background:var(--accent);color:white}.ss-tool{background:white;color:var(--text);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:white;border-radius:5px}.ss-primary:hover{background:#064653}.ss-primary:active{background:#03303B}.ss-primary[aria-disabled=true],button:disabled{background:#B1D0D6;color:#203E47}:focus-visible{outline:3px solid #007589;outline-offset:3px}input,textarea,select{font:inherit;color:var(--text);border:1px solid var(--line);border-radius:4px}input:hover,textarea:hover,select:hover{outline:2px solid var(--accent)}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "visit-brief"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Visit preparation",
+      "links": [
+        {
+          "label": "Visit brief",
+          "href": "/"
+        },
+        {
+          "label": "Visit quotes",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Site support",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Preparing a brief does not book a factory visit.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Factory Visit Desk",
+  "short_name": "Factory Visit Desk",
+  "description": "Prepare a brief for one factory visit before you pay a deposit. Turn your factory address, questions and payment deadline into a file you can share.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edf3f4",
+  "theme_color": "#edf3f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

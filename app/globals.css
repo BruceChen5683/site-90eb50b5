@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   look here (the :root colour, font, radius and motion values, the base
+   styles, anything else). The geometry is the platform's: app/frame.css
+   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
+   page's lines, the spacing and type scale and the control sizes, and the
+   line above swaps Tailwind's own scales for its names (p-group, gap-related,
+   text-2, max-w-content; app/frame-theme.css lists them), so p-4, max-w-5xl
+   and md: do not exist here. The block below names Tailwind colour and
+   radius utilities after the site's CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …); a variable the site does not
+   define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+.skip-link:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.ss-footer a{display:block;margin-block:.45rem}.brief-paper article{white-space:pre-wrap;overflow-wrap:anywhere;max-height:34vh;overflow:auto;padding:1rem;background:white}.brief-paper{background:#ddeff0;padding:1.2rem}.time-fields{display:grid;grid-template-columns:2fr 1fr;gap:1rem}.time-fields>*{min-width:0}.brief-options{margin:1rem 0}.brief-options summary{cursor:pointer;text-decoration:underline}.brief-options[open]{padding-bottom:1rem}.brief-options[open] summary{margin-bottom:1rem}.brief-hint{margin:.6rem 0 0}.ss-tool textarea,.ss-tool input,.ss-tool select{width:100%;min-width:0;border:1px solid #527780;border-radius:4px;padding:.65rem;background:#fff;color:#12353d;font:inherit}.ss-tool textarea:focus,.ss-tool input:focus,.ss-tool select:focus{outline:3px solid #147387;outline-offset:2px}
+.desk-contact{width:min(100%,48rem);margin:1.5rem auto 0;background:#deeceb;color:#173c40;padding:clamp(1.2rem,3vw,2.5rem);border-radius:12px;display:grid;gap:1.2rem}.desk-contact label{display:grid;gap:.5rem;font-weight:600}.desk-contact input,.desk-contact textarea{min-width:0;width:100%;border:1.5px solid #617e81;border-radius:5px;padding:.8rem;color:#143237;background:white;font:inherit}.desk-contact textarea{resize:vertical}.desk-contact button{border:0;border-radius:5px;padding:.9rem 1.4rem;background:#12545e;color:white;font:inherit;font-weight:650;cursor:pointer;justify-self:start}.desk-contact button:hover{background:#103e45}.desk-contact button:active{background:#082e32}.desk-contact :focus-visible{outline:3px solid #00606c;outline-offset:3px}.desk-contact p:empty{margin:0;display:none}.desk-tool-link{margin:2rem auto;max-width:48rem;padding:1rem}
+.desk-reading p{max-width:86ch;line-height:1.58}.desk-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.5rem}.desk-plans article{padding:clamp(1.4rem,3vw,2.6rem);background:#e1edeb;border-radius:12px}.desk-plans strong{display:block;font-size:2.5rem;font-variant-numeric:tabular-nums}.desk-plans a,.desk-tool-link a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}.desk-table{max-width:100%;overflow:auto}.desk-table table{width:100%;min-width:36rem;border-collapse:collapse;text-align:left}.desk-table th,.desk-table td{padding:1rem;border-bottom:1px solid #96abaa}.desk-table thead{background:#e1edeb}.desk-table caption{text-align:left;padding:.7rem 0}
+main>.ss-hero.ss-lines{inline-size:100%;max-inline-size:none;justify-self:stretch;margin-inline:0}.ss-hero-tool .ss-tool{min-block-size:0}.ss-hero-tool .ss-tool-body .ss-fields{align-items:start}.brief-paper{animation:brief-in .18s ease-out}.brief-paper button{padding:.6rem 1rem;border-radius:5px;background:#07586a;color:#fff;cursor:pointer}.brief-paper button:hover{background:#064653}.brief-paper button:active{background:#03303b}.brief-paper a{display:inline-block;padding-block:.65rem;text-decoration:underline}.brief-paper article{margin-top:.75rem;font-variant-numeric:tabular-nums}.brief-options summary{min-height:28px}.ss-primary{cursor:pointer}.ss-primary[aria-disabled=true]{cursor:default}@keyframes brief-in{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.brief-paper{animation:none}}
+/* Keep each question with its writing area, rather than a distant value column. */
+#visit-brief .ss-field{display:flex;flex-direction:column;align-items:stretch;gap:.35rem}#visit-brief .ss-field-control{width:100%;min-width:0}#visit-brief .ss-fields>.time-fields{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1rem}#visit-brief textarea{resize:vertical;min-height:4.5rem;height:4.5rem}#visit-brief input:hover,#visit-brief textarea:hover,#visit-brief select:hover{outline:2px solid #286675}#visit-brief [data-tool-action][aria-disabled=true]{background:#41747b;color:white;opacity:1}#visit-brief .ss-fields{align-items:start}#visit-brief :is(input,textarea,select):disabled{background:#e2e9e9;color:#405b5d}
+@media(min-width:800px){#visit-brief>.ss-fields{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem 2rem}#visit-brief .time-fields{grid-column:1/-1}#visit-brief textarea{height:6rem}}
+@media(max-width:600px){#visit-brief .ss-fields>.time-fields{grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:.6rem}#visit-brief input[type=datetime-local]{font-size:15px;padding-inline:.35rem}}
+#visit-brief .example-link{display:inline-block;background:transparent;border:0;padding:2px 4px;color:inherit;font:inherit;text-decoration:underline;min-height:24px;cursor:pointer}#visit-brief .example-link:hover,#visit-brief .example-link:active{color:#113b33;background:#d0e5dc}
+@media(min-width:900px){#visit-brief[data-state=result]{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 32px;align-items:start}#visit-brief[data-state=result]>:not([aria-live]){grid-column:1}#visit-brief[data-state=result]>div[aria-live]{grid-column:2;grid-row:1/span 5;align-self:stretch}#visit-brief .brief-paper{margin:0}#visit-brief .brief-paper article{max-height:280px;overflow:auto}}

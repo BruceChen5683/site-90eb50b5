@@ -9,7 +9,7 @@
   {
     "path": "/",
     "contentKey": "home",
-    "title": "China Supplier Verification: Free Brief | Factory Visit Desk",
+    "title": "China Supplier Verification & Factory Visits | Factory Visit Desk",
     "description": "Prepare for China supplier verification with a free downloadable visit brief for one factory, your evidence questions and your payment deadline.",
     "index": true,
     "canonical": "/",
@@ -761,7 +761,8 @@
       {
         "label": "Pricing",
         "href": "/pricing/"
-      }
+      },
+      { "label": "Sample factory visit report", "href": "/sample-report/" }
     ]
   },
   {

@@ -1,19 +1,25 @@
 {
-  "title": "Cookie Policy | Factory Visit Desk",
-  "description": "How to manage cookies and site data in your browser and where to ask about privacy.",
-  "h1": "Cookies",
-  "heroText": "Cookies and similar site data are managed in your browser.",
+  "title": "Cookie Policy — Factory Visit Desk",
+  "description": "Cookie Policy for Factory Visit Desk: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Factory Visit Desk. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "settings",
-      "title": "Manage site data",
-      "body": "Use your browser’s site settings to inspect, block or clear cookies for this site. Clearing site data does not delete a visit brief you already downloaded."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. This site does not measure visits."
     },
     {
-      "id": "questions",
-      "title": "Privacy questions",
-      "body": "For information you enter or send, see the [privacy policy](/privacy/). For a question about cookies, use the [contact form](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-12"
+  }
 }

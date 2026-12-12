@@ -2,7 +2,7 @@
   "title": "Visit Quotes and Brief Review | Factory Visit Desk",
   "description": "Compare the free visit brief with a paid Brief Review. See what the review covers before requesting a separate quote for a factory visit.",
   "h1": "Visit Quotes and Brief Review",
-  "heroText": "Draft your own brief if you know what to ask. Choose a review if you want feedback before you hand the visit scope to someone on the ground.",
+  "heroText": "To compare quotes for a factory visit in China, send each visitor the same brief. The free tool helps you specify the site, the evidence you need and when you need the report.",
   "ctas": [
     {
       "label": "Draft a free visit brief",
@@ -23,6 +23,25 @@
         {
           "title": "Brief Review",
           "body": "$39.99 once. Feedback on the evidence and follow-up you ask for at one site, covering up to five questions. No factory visit is included."
+        }
+      ]
+    },
+    {
+      "id": "quote-request",
+      "title": "A quote request you can reuse",
+      "body": "Fill in the brackets and send the same request to each provider. Compare totals only after each provider confirms the same hours, evidence and report deadline; ask about missing costs rather than treating them as zero.",
+      "items": [
+        {
+          "title": "1. Fix the scope",
+          "body": "Please quote one visit to [full factory address, city and province] on [date or window], for [hours on site]. We need to check [questions or production process]. Site access and photography are [confirmed, restricted or not confirmed]."
+        },
+        {
+          "title": "2. Specify the handoff",
+          "body": "For each question, please report what you observed, include [permitted photos or records] and flag what you could not verify. We need the report in [language] by [date, time and time zone], before our deposit is due."
+        },
+        {
+          "title": "3. Ask for the same breakdown",
+          "body": "Please separate the visit fee, travel, interpretation, report and taxes. State the total and currency, exclusions, quote expiry and charges for cancellation, denied access or a return visit."
         }
       ]
     },

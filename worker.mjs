@@ -157,6 +157,15 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+async function weeklyProof(request, env) {
+  const headers = {'Cache-Control':'no-store'};
+  if (request.method !== 'GET') return new Response(null,{status:405,headers});
+  try {
+    const cutoff = new Date(Date.now() - 7*86400000).toISOString();
+    const row = await env.DB.prepare("SELECT COUNT(*) AS results FROM shipsite_events WHERE name='task_complete' AND path='/' AND occurred_at>=? AND COALESCE(json_extract(props,'$.probe'),0)=0").bind(cutoff).first();
+    return Response.json({usage:row.results > 0 ? 'live' : 'off',results:row.results},{headers});
+  } catch { return new Response(null,{status:503,headers}); }
+}
 import { receiveEvent } from "./backend/events.mjs";
 
 export default {
@@ -164,7 +173,7 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const path = new URL(request.url).pathname;
-    const response = path === "/api/_site/events" ? await receiveEvent(request, env) : path === "/api/_site/contact" ? await contact(request, env) : await env.ASSETS.fetch(request);
+    const response = path === "/api/conversion-proof" ? await weeklyProof(request, env) : path === "/api/_site/events" ? await receiveEvent(request, env) : path === "/api/_site/contact" ? await contact(request, env) : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

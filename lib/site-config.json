@@ -47,7 +47,7 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Visit Quotes and Brief Review | Factory Visit Desk",
+      "title": "China Factory Visit Quote and Brief Review | Factory Visit Desk",
       "description": "Compare the free visit brief with a paid Brief Review. See what the review covers before requesting a separate quote for a factory visit.",
       "index": true,
       "canonical": "/pricing/",
@@ -844,5 +844,8 @@
       "google_sign_in",
       "live_payment_keys"
     ]
+  },
+  "analyticsTags": {
+    "ga4": "G-WC1KNMQ9PF"
   }
 }

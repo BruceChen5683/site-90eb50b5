@@ -732,7 +732,7 @@
   },
   "publicSalesAllowed": false,
   "runtimePrivacy": {
-    "analytics": "none",
+    "analytics": "aggregate",
     "requiresConsent": true
   },
   "demandSelectionHash": null,

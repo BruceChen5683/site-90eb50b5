@@ -8,89 +8,89 @@
     {
       "id": "scope",
       "title": "Choose what to check",
-      "body": "Use a visit brief when you have a candidate site and a claim that could affect your order. Put questions about the legal entity and questions about the workshop on separate tracks.",
+      "body": "Start your notes with the factory address. On the next lines, list the questions that could change your decision about paying the deposit. A question about the company on the contract needs different evidence from a question about the workshop.",
       "items": [
         {
           "title": "Contracting company",
-          "body": "[China Checkup](https://www.chinacheckup.com/product/china-essential-verification) lists the official name and registered address in its company registration report (read December 11, 2026). Compare those details with the entity named on your purchase contract."
+          "body": "[China Checkup](https://www.chinacheckup.com/product/china-essential-verification) lists the official name and registered address in its company registration report. Compare those details with the entity on your purchase contract; do not assume the registered address is the production site."
         },
         {
           "title": "Production location",
-          "body": "A registered office is not proof that a production process happens there. Ask which workshop would handle your order and which steps, if any, would be sent to another site."
+          "body": "Name the process as well as the product. Ask which workshop will handle your order and which steps the supplier expects to send elsewhere."
         },
         {
           "title": "Visit scope",
-          "body": "[V-Trust](https://www.v-trust.com/en/our-services/supplier-evaluation) describes factory audits that assess production capability and quality controls (read December 11, 2026). If you need that breadth, a brief for a few buyer questions is not an audit."
+          "body": "[V-Trust](https://www.v-trust.com/en/our-services/supplier-evaluation) describes audits of production capability and quality controls. A brief for a few buyer questions does not give you that assessment."
         }
       ]
     },
     {
       "id": "example",
-      "title": "Try a sample question",
-      "body": "This fictional example shows how to turn a general promise into something a colleague can check.",
+      "title": "From a supplier claim to a visit question",
+      "body": "Suppose a supplier says it makes your pump housings in Suzhou. A visitor needs a location, something to look for and a deadline for reporting back.",
       "steps": [
         {
-          "title": "Name the site and time",
-          "body": "Use a sample address such as Building 2, 88 Example Road, Suzhou, China. Set the deposit deadline to 16:00 UTC+08:00 on March 10, rather than writing ‘end of day.’"
+          "title": "Identify the workshop",
+          "body": "Put the address from the supplier’s invitation in your notes, including the building number. Ask: ‘Will the housings for our order be molded at this address, or will they arrive here for assembly?’"
         },
         {
-          "title": "Name the operation",
-          "body": "Instead of asking ‘Are you the factory?’ ask ‘Will the housings for our order be molded at this address?’ That leaves room for the supplier to explain a split between molding and assembly."
+          "title": "Ask for evidence tied to the part",
+          "body": "Request a look at the molding area and a redacted work order for a comparable housing. In More options, add the drawing revision or the source of the claim so the visitor knows which part you mean."
         },
         {
-          "title": "Specify what to request",
-          "body": "Ask to see the molding area and a redacted work order for a comparable part. If neither is available, ask who can confirm the assigned production site before the payment decision."
+          "title": "Set the handoff time",
+          "body": "Enter the payment date and time with its UTC offset. If your deadline is 16:00 in Suzhou, enter +08:00. The brief keeps that offset with the deadline so the person reporting back knows which clock to use."
         }
       ]
     },
     {
       "id": "visit-outcomes",
       "title": "Read the visit notes",
-      "body": "The brief is a plan, not a finding. When someone returns from the site, have them label what supports each answer so a second reader can tell what is still open.",
+      "body": "Download the brief as a text file and give it to the person checking the site. Its evidence requests are instructions, not findings. The [sample factory visit report](/sample-report/) shows how to record answers without overstating them.",
       "items": [
         {
-          "title": "Onsite observations",
-          "body": "Record what was visible that day. Seeing a molding machine running shows activity at the time of the visit; it does not show that the machine is reserved for your order."
+          "title": "Observed onsite",
+          "body": "Record which machine was running, where it was and which part was visible. A machine in use on the day does not establish that its next run is reserved for your order."
         },
         {
-          "title": "Supplier statements",
-          "body": "Attribute a future commitment to the person who made it. Note the role of the production manager who says your run is scheduled and ask for a dated record that ties the statement to your order."
+          "title": "Reported by the supplier",
+          "body": "Attribute a production date to the person who gave it. Ask for a schedule that names your part or purchase order before treating the date as confirmed."
         },
         {
-          "title": "Not confirmed",
-          "body": "If site access stops at reception, record which areas were not seen and why. Keep the question open rather than treating restricted access as proof for or against the supplier."
+          "title": "Still open",
+          "body": "If the test bay is closed, record the access limit and ask who can supply a matching test record. Leave the question open until that evidence arrives."
         }
       ]
     },
     {
       "id": "review",
       "title": "Optional human review",
-      "body": "Brief Review is $9 once for one review of up to 3 questions. Deep Brief Review is $29 once for one review of up to 6 questions, with a prioritized follow-up plan.",
+      "body": "Preparing the brief is free. If you need someone to review the wording, the [pricing page](/pricing/) distinguishes the proposed human reviews from the downloadable brief. Paid reviews are not open for orders.",
       "items": [
         {
-          "title": "After you have a result",
-          "body": "[Get a brief review](/pricing/) if you want a second reader to help make your evidence requests clearer before you hand them over."
+          "title": "A review is not a visit",
+          "body": "Feedback on your questions does not confirm a factory claim. A site visit needs a separately agreed scope, fee and access arrangements."
         }
       ]
     },
     {
       "id": "back-to-tool",
-      "title": "Build your visit brief",
-      "body": "[Build my visit brief](/#tool)"
+      "title": "Prepare the visitor’s copy",
+      "body": "Have your address, questions and payment deadline to hand. You can edit the notes before downloading the final text."
     }
   ],
   "faq": [
     {
       "question": "Does the tool upload my draft?",
-      "answer": "No. The free brief is prepared and exported in your browser. Read the [privacy policy](/privacy/) before sharing material separately."
+      "answer": "No. Preparing and downloading the brief happens in your browser. A quote enquiry is separate: review the message and send it only when you want the operator to receive it."
     },
     {
       "question": "Can I get a factory visit quote here?",
-      "answer": "No. Factory Visit Desk is an independent site run by its owner. See [what the site does](/about/) before looking for an onsite provider."
+      "answer": "Yes. Choose Get a factory visit quote after preparing your brief. Check the address and deadline in the contact form and add your reply email. Sending the request does not book a visit or take payment."
     },
     {
       "question": "What if the visit has to happen after payment?",
-      "answer": "Ask the supplier whether the payment date can move or whether evidence can be provided remotely in time. Keep the timing gap visible when you decide what to do next."
+      "answer": "Ask whether the payment date can move or dated evidence can be provided remotely in time. If neither is possible, record what will still be unknown at the deadline."
     }
   ],
   "schema": {

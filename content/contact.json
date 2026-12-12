@@ -8,22 +8,22 @@
     {
       "id": "tool-help",
       "title": "Help with a brief",
-      "body": "For a problem with a brief, include your browser, a fictional example and the result you expected. For a feature request, describe the step you cannot complete."
+      "body": "Tell us which step failed: entering notes, setting the payment deadline, downloading the text file or editing a result. Include your browser and a fictional example rather than your supplier’s records."
     },
     {
       "id": "order-help",
-      "title": "Review or billing help",
-      "body": "Include your order reference and the issue, never card details. For refund eligibility, see the [refund policy](/refund/)."
+      "title": "Questions about a charge",
+      "body": "The brief and its text download are free. If you see an unexpected charge, include the merchant name shown and the date, not a card number or bank statement. See the [refund policy](/refund/)."
     },
     {
       "id": "privacy-help",
       "title": "Privacy requests",
-      "body": "Tell us which information you want to access or delete. See the [privacy policy](/privacy/) before sharing any personal information."
+      "body": "If you want to access or delete a message you sent here, identify it by its reply address and approximate date. The [privacy policy](/privacy/) explains which information the site processes."
     },
     {
       "id": "visit-requests",
-      "title": "Visit requests",
-      "body": "This form does not arrange visits or resolve disputes with suppliers."
+      "title": "Before requesting a visit",
+      "body": "Review the message before sending. An enquiry is not a booking, an agreed price or a commitment to visit before your deadline. Do not include deposit instructions, identity documents or confidential drawings."
     }
   ],
   "schema": {

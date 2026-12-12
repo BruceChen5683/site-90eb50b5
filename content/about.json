@@ -7,28 +7,28 @@
   "sections": [
     {
       "id": "method",
-      "title": "How the brief works",
-      "body": "The [visit brief tool](/) uses the address, your questions and a payment deadline with its UTC offset. It pairs each question with evidence to ask for and a follow-up."
+      "title": "From the buyer’s desk to the workshop",
+      "body": "The [visit brief tool](/#visit-brief) turns your notes into a text file for the person visiting the factory. Give them the site address, the questions that matter to your order and the payment deadline with its UTC offset. Each question has an evidence request and a follow-up."
     },
     {
       "id": "limits",
-      "title": "What it leaves open",
-      "body": "A sample report can show how findings are recorded, but it cannot confirm what happened at your factory visit.",
+      "title": "What counts as an answer?",
+      "body": "The [sample factory visit report](/sample-report/) shows the distinction between a host’s answer and something the visitor could actually check. It is an example, not a report about your supplier.",
       "items": [
         {
-          "title": "Statements and observations",
-          "body": "Keep supplier statements separate from what you saw in the production process. Mark anything you could not check as not confirmed."
+          "title": "When a process is visible",
+          "body": "Describe the part, operation and location the visitor saw. If the host says another workshop handles finishing, attribute that statement to the host until the visitor can check it."
         },
         {
-          "title": "No site visit included",
-          "body": "The site does not arrange access or send someone to the factory."
+          "title": "When access is still needed",
+          "body": "Downloading a brief does not book a visit. Use Get a factory visit quote on your completed brief to discuss scope and cost. An onsite visit requires an agreed service fee and factory access."
         }
       ]
     },
     {
       "id": "operator",
-      "title": "Who runs it",
-      "body": "Factory Visit Desk is an independent site run by its owner. Use the [contact form](/contact/) to ask a question about the brief."
+      "title": "Who runs the desk",
+      "body": "Factory Visit Desk is an independent site run by its owner. Use the [contact form](/contact/) for questions about the brief or a proposed visit."
     }
   ],
   "schema": {

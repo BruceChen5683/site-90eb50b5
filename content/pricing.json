@@ -37,6 +37,7 @@
       "table": {
         "caption": "What each review covers",
         "columns": [
+          "Scope",
           "Free",
           "Brief Review",
           "Deep Brief Review"
@@ -46,7 +47,8 @@
             "cells": [
               "Questions reviewed",
               "No review",
-              "3 per review"
+              "3 per review",
+              "6 per review"
             ]
           }
         ]

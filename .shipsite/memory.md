@@ -17,7 +17,8 @@ _(none yet)_
 - 2026-12-11 · 买家支付考察服务费后，由服务方代买家到候选工厂实地考察。 (from dijiang:turn_9c8450b15d4a4298994a)
 
 ## Open issues
-_(none yet)_
+- 2026-12-12 · QA keeps finding: product-readiness: no executable capability surface — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_d226cbc8-ade-infra-qa)
+- 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_d226cbc8-ade-infra-qa)
 
 ## Lessons
 _(none yet)_

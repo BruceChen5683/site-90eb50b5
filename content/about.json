@@ -1,41 +1,55 @@
 {
-  "title": "About Factory Visit Desk",
-  "description": "See who runs Factory Visit Desk, how a visit brief is prepared and where the tool stops.",
+  "title": "About | Factory Visit Desk",
+  "description": "How Factory Visit Desk helps buyers prepare a factory visit and where its role ends.",
   "h1": "About Factory Visit Desk",
-  "heroText": "Factory Visit Desk helps buyers brief the person who will visit a supplier’s factory before a payment decision.",
+  "heroText": "Factory Visit Desk helps buyers prepare for a visit when a supplier payment is approaching.",
   "ctas": [],
   "sections": [
     {
       "id": "method",
-      "title": "How a question becomes a visit instruction",
-      "body": "In the [free visit brief tool](/), give the factory address as your visitor will need it. Put each question on a separate line. If you need to see a process rather than hear an explanation, open More options and choose the evidence to request for that question. The downloadable text keeps your wording alongside the request and its follow-up."
+      "title": "How the brief works",
+      "body": "The [visit brief tool](/) uses the address, your questions and a payment deadline with its UTC offset. It pairs each question with evidence to ask for and a follow-up."
     },
     {
-      "id": "boundaries",
-      "title": "A plan for a visit, not proof of one",
-      "body": "A buyer can supply a registered name or a credit code without knowing whether it belongs to the workshop at the proposed address. The brief marks those details as unverified. Use the payment deadline and UTC offset to tell the visitor when you need their observations back; a date in the brief does not confirm an appointment."
+      "id": "limits",
+      "title": "What it leaves open",
+      "body": "A sample report can show how findings are recorded, but it cannot confirm what happened at your factory visit.",
+      "items": [
+        {
+          "title": "Statements and observations",
+          "body": "Keep supplier statements separate from what you saw in the production process. Mark anything you could not check as not confirmed."
+        },
+        {
+          "title": "No site visit included",
+          "body": "The site does not arrange access or send someone to the factory."
+        }
+      ]
     },
     {
-      "id": "owner",
-      "title": "Who runs the desk",
-      "body": "Factory Visit Desk is independently run by its owner. To discuss a visit, send the proposed address, questions and deadline through the [contact form](/contact/). A visit needs a separate quote and agreement on access, scope and the service fee."
+      "id": "operator",
+      "title": "Who runs it",
+      "body": "Factory Visit Desk is an independent site run by its owner. Use the [contact form](/contact/) to ask a question about the brief."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "About",
-        "item": "https://site.example/about/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://site.example/about/"
+          }
+        ]
       }
     ]
   }

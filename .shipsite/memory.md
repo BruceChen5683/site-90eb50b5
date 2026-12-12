@@ -21,4 +21,4 @@ _(none yet)_
 - 2026-12-12 · QA keeps finding: product-readiness: the tool route / renders no interactive control at all (measured on the exported page, not on the contract); the exported page must carry a working tool surface a visitor can operate  — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_d226cbc8-ade-infra-qa)
 
 ## Lessons
-_(none yet)_
+- 2026-12-12 · 手机生成任务单后，用结果替换输入面，把下载放在结果标题旁；编辑时恢复原输入。 — why: 390×844 的实测中，下载键从第 891 像素才出现；把结果追加在表单下方，会让买家生成后看不到如何带走任务单。 (from run_bfd17dd9-57a-design)

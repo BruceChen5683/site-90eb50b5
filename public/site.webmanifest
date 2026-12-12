@@ -1,11 +1,11 @@
 {
   "name": "Factory Visit Desk",
   "short_name": "Factory Visit Desk",
-  "description": "Prepare a brief for one factory visit before you pay a deposit. Turn your factory address, questions and payment deadline into a file you can share.",
+  "description": "Prepare and download a free pre-deposit factory visit brief with one supplier address, evidence questions and your payment deadline.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#edf3f4",
-  "theme_color": "#edf3f4",
+  "background_color": "#eff4f6",
+  "theme_color": "#eff4f6",
   "icons": [
     {
       "src": "/favicon.svg",

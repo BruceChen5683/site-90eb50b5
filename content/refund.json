@@ -1,25 +1,19 @@
 {
-  "title": "Refund Policy — Factory Visit Desk",
-  "description": "Refund Policy for Factory Visit Desk: data practices, commitments, and how to reach the operator.",
-  "h1": "Refund Policy",
-  "heroText": "This page states the refund policy for Factory Visit Desk. Practices change only after this page is updated.",
+  "title": "Refunds and Cancellation | Factory Visit Desk",
+  "description": "What to do if you see an unexpected Factory Visit Desk charge and what this policy does not cover.",
+  "h1": "Refunds and Cancellation",
+  "heroText": "There is no paid order to cancel or refund. The [review pricing page](/pricing/) lists options that are not available to buy.",
   "ctas": [],
   "sections": [
     {
-      "id": "refund",
-      "title": "Refund",
-      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A one-off purchase takes effect when the payment succeeds and does not renew. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
+      "id": "unexpected-charge",
+      "title": "Unexpected charges",
+      "body": "If you see a charge that appears to come from this site, [report it to the owner](/contact/). Include the date, amount and statement description, but not your full card number."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "supplier-payments",
+      "title": "Supplier payments",
+      "body": "This policy does not cover deposits or other payments you make to a supplier. Raise those with the seller or your payment provider."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Refund Policy",
-    "dateModified": "2026-12-11"
-  }
+  ]
 }

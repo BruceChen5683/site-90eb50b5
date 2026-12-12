@@ -731,14 +731,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "live_payment_keys"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "none",
     "requiresConsent": true
@@ -792,10 +784,7 @@
     "billingE2E": false,
     "backendMode": "WORKER_REQUIRED"
   },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;700&display=swap"
-  ],
+  "fontLinks": [],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
@@ -847,5 +836,13 @@
       ]
     }
   ],
-  "footerNote": "Preparing a brief does not book a factory visit."
+  "footerNote": "Preparing a brief does not book a factory visit.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ]
+  }
 }

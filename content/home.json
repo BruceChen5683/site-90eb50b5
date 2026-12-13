@@ -42,7 +42,7 @@
     {
       "id": "visit-outcomes",
       "title": "What counts as evidence?",
-      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. Here is a simulated example, not a report from a factory.",
+      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. These are simulated examples, not a report from a factory.",
       "steps": [
         {
           "title": "Ask to see the coating line",
@@ -59,6 +59,10 @@
         {
           "title": "Leave a follow-up",
           "body": "Ask for a production record identifying the order and site. If it is unavailable, note the gap and agree who will check the reply before the deposit decision."
+        },
+        {
+          "title": "Trace the steel used for the brackets",
+          "body": "The stock tag and mill certificate both show heat number H742, but work order MB-18 has no heat number. Request the material issue record linking H742 to MB-18. Until that link is documented, flag the steel used for the brackets as unverified."
         }
       ]
     },

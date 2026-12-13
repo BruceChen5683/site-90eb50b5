@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-13 · 本项目对外联系和邮件转发地址使用 support@factoryvisitdesk.com，不使用 hello 前缀。 — owner's words: "【hello@factoryvisitdesk.com 还没开通，点一下就转到你的邮箱（免费）。】应该是support@factoryvisitdesk.com" (from dijiang:turn_ee704e36c34c4ce48fad)
 
 ## Never do
 _(none yet)_

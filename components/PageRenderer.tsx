@@ -244,7 +244,7 @@ function pageConfig(config: SiteConfig): SiteConfig {
   };
 }
 
-export function PageRenderer({ route, content, config, locale }: { route: Route; content: PageContent; config: SiteConfig; locale?: SiteLocale }) {
+export function PageRenderer({ route, content, config, locale, interior }: { interior?: typeof nativeRoutes[string]; route: Route; content: PageContent; config: SiteConfig; locale?: SiteLocale }) {
   const canonicalPath = config.routes.find((r) => r.path === route.path)?.canonical ?? route.path;
   const canonical = absoluteSiteUrl(canonicalPath);
   // hreflang cluster for this page: empty on single-language sites and on
@@ -268,7 +268,7 @@ export function PageRenderer({ route, content, config, locale }: { route: Route;
   // link is stamped here (owner 2026-11-20): the site's own code adds each
   // with the owner's connected accounts (.shipsite/plan/owner-accounts.md),
   // and QA measures the outcome.
-  const NativeInterior = nativeRoutes[normalizeRoutePath(route.path)] ?? nativeRoutes[route.path];
+  const NativeInterior = interior ?? nativeRoutes[normalizeRoutePath(route.path)] ?? nativeRoutes[route.path];
   if (route.coverageMode !== "redirect" && !NativeInterior) {
     throw new Error(`native_route_missing:${route.path}`);
   }

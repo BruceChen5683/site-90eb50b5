@@ -24,6 +24,7 @@ const primary = {
   exampleCredit: "Example enquiry written by Factory Visit Desk. It does not describe a completed visit.",
   exampleAddress: "Pump assembly workshop, Building 3, Longshan Industrial Park, Beilun, Ningbo, Zhejiang",
   exampleQuestions: "Can the visitor watch a housing from our order being machined?\nDoes the packing record show which units belong to our shipment?",
+  editInputs: "Edit inputs",
   briefTitle: "Factory visit brief",
   address: "Factory address",
   questions: "Questions for the visitor",

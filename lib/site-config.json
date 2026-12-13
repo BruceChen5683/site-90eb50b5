@@ -837,6 +837,7 @@
     }
   ],
   "footerNote": "Preparing a brief does not book a factory visit.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -845,7 +846,6 @@
       "live_payment_keys"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-WC1KNMQ9PF"
   },

@@ -30,6 +30,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main-content">
         <HeroTool title={content.h1}><VisitBrief t={t} /></HeroTool>
         {sections}
+        <p><small>Last updated: <time dateTime="2026-12-13">December 13, 2026</time></small></p>
       </main>
       <SiteFooter config={config} />
     </>

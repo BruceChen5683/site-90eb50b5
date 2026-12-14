@@ -2,7 +2,7 @@
   "title": "China Factory Visit Quote and Brief Review | Factory Visit Desk",
   "description": "Compare the free visit brief with a paid Brief Review. See what the review covers before requesting a separate quote for a factory visit.",
   "h1": "China Factory Visit Quotes and Brief Review",
-  "heroText": "Comparing quotes for two factories in China? Draft a separate brief for each site. For example, if machining ends at noon at one plant and assembly starts at 1 pm at the other, ask whether travel and gate checks fit between visits. Compare a shared day rate with two separate visits only after confirming time on site, travel charges and a report for each factory.",
+  "heroText": "Can two factories in China share one visit day? If machining at Site A ends at noon and assembly at Site B starts at 1 pm, you have 60 minutes. Allow 45 minutes for the transfer plus 20 minutes for gate checks. That’s 65 minutes, so you’d miss the first 5 minutes of assembly. Ask for a later assembly slot or schedule the visits on separate days.",
   "ctas": [
     {
       "label": "Draft a free visit brief",
@@ -28,20 +28,16 @@
     },
     {
       "id": "quote-request",
-      "title": "A quote request you can reuse",
-      "body": "Fill in the brackets and send the same request to each provider. Compare totals only after each provider confirms the same hours, evidence and report deadline; ask about missing costs rather than treating them as zero.",
+      "title": "Two-site quote request",
+      "body": "Draft a brief for each factory. Fill in the brackets and send both briefs with this request to each provider. Compare totals for the same hours and evidence. Ask about missing costs rather than treating them as zero.",
       "items": [
         {
-          "title": "1. Fix the scope",
-          "body": "Please quote one visit to [full factory address, city and province] on [date or window], for [hours on site]. We need to check [questions or production process]. Site access and photography are [confirmed, restricted or not confirmed]."
+          "title": "Visits and evidence",
+          "body": "Please quote visits to Site A [full address, date, time and hours on site] and Site B [full address, date, time and hours on site]. For each site, confirm access and photography rules. Answer each question in its brief with observations and permitted photos or records. Flag anything you couldn’t verify. Send separate reports in [language] by [A deadline and time zone] and [B deadline and time zone], before our deposit is due."
         },
         {
-          "title": "2. Specify the handoff",
-          "body": "For each question, please report what you observed, include [permitted photos or records] and flag what you could not verify. We need the report in [language] by [date, time and time zone], before our deposit is due."
-        },
-        {
-          "title": "3. Ask for the same breakdown",
-          "body": "Please separate the visit fee, travel, interpretation, report and taxes. State the total and currency, exclusions, quote expiry and charges for cancellation, denied access or a return visit."
+          "title": "Travel and fees",
+          "body": "Please quote two totals in [currency]: one day with shared travel and two separate trips. Confirm the time needed between sites. For each option, itemize visit fees, travel, interpretation, reports and taxes. When does overtime start and what is the hourly rate? List exclusions, quote expiry and any charges for cancellation, denied access or a return visit."
         }
       ]
     },

@@ -19,6 +19,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     return (
       <Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i === 1}>
         {s.items && <Points items={s.items.map(x => ({ title: x.title, text: x.body }))} />}
+        {s.id === "scope" && <a href="/china-factory-visit-quote/">Visit quote checklist</a>}
         {s.steps && <Points ordered items={s.steps.map(x => ({ title: x.title, text: x.body }))} />}
         {s.id === "visit-outcomes" && <a href="#visit-brief">{t.runBrief}</a>}
       </Section>

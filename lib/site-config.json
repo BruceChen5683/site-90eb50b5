@@ -238,6 +238,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/china-factory-visit-quote/",
+      "contentKey": "china-factory-visit-quote",
+      "role": "guide",
+      "title": "China Factory Visit Quote: Single-Site RFQ Checklist",
+      "description": "Request a quote for one factory visit in China. Specify the workshop address, what to check, what evidence is allowed, and when findings are due.",
+      "index": true,
+      "navLabel": "Visit quote checklist",
+      "lastModified": "2026-12-15",
+      "canonical": "/china-factory-visit-quote/"
     }
   ],
   "nav": [
@@ -798,6 +809,10 @@
         {
           "label": "Visit quotes",
           "href": "/pricing/"
+        },
+        {
+          "label": "Visit quote checklist",
+          "href": "/china-factory-visit-quote/"
         }
       ]
     },

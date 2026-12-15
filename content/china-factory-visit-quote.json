@@ -1,0 +1,41 @@
+{
+  "title": "China Factory Visit Quote: Single-Site RFQ Checklist",
+  "description": "Request a quote for one factory visit in China. Specify the workshop address, what to check, what evidence is allowed, and when findings are due.",
+  "h1": "What to include in a factory visit quote request",
+  "heroText": "Already chosen a factory and know whom to ask for a quote? Before you send the request, check that it covers:\n\n- The workshop address and exact entrance\n- Who will arrange site access\n- What the visitor should check\n- What evidence the visitor may collect\n- When you need the findings",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "illustrative-enquiry",
+      "title": "Illustrative enquiry: pump housing workshop",
+      "body": "Replace the bracketed fields with your details before sending.\n\nSubject: Quote request: pump housing workshop visit in Ningbo.\n\nPlease quote a visit to the workshop below.",
+      "items": [
+        {
+          "title": "Workshop and arrival",
+          "body": "Workshop address: [building and street], [district], Ningbo, Zhejiang, China\n\nGate or entrance: [gate name or number]\n\nHost contact: [name and phone number]\n\nProposed visit date and time: [date and time]"
+        },
+        {
+          "title": "Check the machining step",
+          "body": "Observe pump housing machining at the workshop and record the step you actually see."
+        },
+        {
+          "title": "Check the job record",
+          "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch. Seeing pump housings being machined does not establish that they are for our order."
+        },
+        {
+          "title": "Access and evidence",
+          "body": "Please confirm which workshop areas the visitor may enter, which records they may review, and whether they may photograph the machining setup and the part label. Where photos are not allowed, please take written notes. Mark each unresolved item ‘not confirmed’ and give the reason, such as no machining run during the visit."
+        },
+        {
+          "title": "Findings and deposit deadline",
+          "body": "Please send short written findings in English, organized by question. Keep what the visitor saw onsite and what the records showed separate from what the supplier said.\n\nFindings due: [date] at [time], China Standard Time.\n\nLater deposit deadline: [date] at [time], China Standard Time.\n\nBefore quoting, please flag any part of the request you can’t cover or any timing issue that could delay the findings."
+        }
+      ]
+    },
+    {
+      "id": "next-step",
+      "title": "Next step",
+      "body": "[Visit brief](/)"
+    }
+  ]
+}

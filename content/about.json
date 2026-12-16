@@ -3,12 +3,18 @@
   "description": "See who runs Factory Visit Desk, how a visit brief is prepared and where the tool stops.",
   "h1": "About Factory Visit Desk",
   "heroText": "Factory Visit Desk helps buyers brief the person who will visit a supplier’s factory before a payment decision.",
+  "lastModified": "2026-12-16",
   "ctas": [],
   "sections": [
     {
       "id": "method",
       "title": "How a question becomes a visit instruction",
       "body": "In the [free visit brief tool](/), give the factory address as your visitor will need it. Put each question on a separate line. If you need to see a process rather than hear an explanation, open More options and choose the evidence to request for that question. The downloadable text keeps your wording alongside the request and its follow-up."
+    },
+    {
+      "id": "coating-example",
+      "title": "Example: Does the factory coat parts in-house?",
+      "body": "The supplier says it coats your parts in-house. Ask the visitor to watch the coating line and match the batch number on the parts to the job card for your order. If the supplier refuses access, record “In-house coating unverified: line access refused.” Refusal alone does not show that the supplier outsourced the work."
     },
     {
       "id": "boundaries",
@@ -18,7 +24,7 @@
     {
       "id": "owner",
       "title": "Who runs the desk",
-      "body": "Factory Visit Desk is independently run by its owner. To discuss a visit, send the proposed address, questions and deadline through the [contact form](/contact/). A visit needs a separate quote and agreement on access, scope and the service fee."
+      "body": "Factory Visit Desk is independently run by its owner. To discuss a visit, send the proposed address, questions and deadline through the [contact form](/contact/). A visit needs a separate quote and agreement on access, scope and the service fee. See the [factory visit quote checklist](/china-factory-visit-quote/) for what to include."
     }
   ],
   "schema": {

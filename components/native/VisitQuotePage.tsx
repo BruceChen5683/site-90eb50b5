@@ -16,7 +16,18 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
       </Section>
       <Section id={example.id} title={example.title} lead={instruction}>
         {request.map(line => <p key={line}>{line}</p>)}
-        <RequestList section={example} />
+        <div className="ss-cards" data-columns="1">
+          {example.items?.map(item => (
+            <div key={item.title}>
+              <div className="ss-sidebar">
+                <div className="ss-flow"><h3>{item.title}</h3></div>
+                <div className="ss-flow">
+                  {item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </Section>
       <Section id={idle.id} title={idle.title}>
         {idle.body.split('\n\n').map(line => <p key={line}>{line}</p>)}

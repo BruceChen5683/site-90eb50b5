@@ -4,6 +4,7 @@
   "h1": "What to include in a factory visit quote request",
   "heroText": "Already chosen a factory and know whom to ask for a quote? Before you send the request, check that it covers:\n\n- The workshop address and exact entrance\n- Who will arrange site access\n- What the visitor should check\n- What evidence the visitor may collect\n- When you need the findings",
   "ctas": [],
+  "updated": "Last updated: 16 December 2026",
   "sections": [
     {
       "id": "illustrative-enquiry",
@@ -33,9 +34,37 @@
       ]
     },
     {
+      "id": "idle-machine",
+      "title": "If machining isn’t running",
+      "body": "If the host tells you before departure that the pump housing run has moved, contact us immediately before travelling. If you find the machine idle on arrival, message us from the workshop within 15 minutes. Don’t wait for the final report.\n\nTell us which machine you saw, why the host says it stopped and when the next run is expected. Say whether you saw that time on a production schedule or heard it from the host."
+    },
+    {
+      "id": "interim-update",
+      "title": "When to update us and what to check instead",
+      "body": "Include the latest time we can reply in China Standard Time. We’ll decide whether to wait for a restart, move the visit to the next run or proceed with the checks below. Tell us which options still allow findings before our deposit deadline.",
+      "items": [
+        {
+          "title": "If we haven’t replied by then",
+          "body": "Before departure, hold off on travel. If already onsite, make the permitted checks below before leaving. Send a second update before you leave, even if the host can’t give a restart time."
+        },
+        {
+          "title": "Trace a housing to the job",
+          "body": "Ask to see a partly machined housing. Follow its batch number from the tray label to the job sheet and the latest inspection record. Note the operation, machine ID and date shown, and any missing or conflicting entries."
+        },
+        {
+          "title": "Check the setup",
+          "body": "Compare the fixture on the idle machine with the setup sheet for our drawing revision. With permission, photograph the fixture and batch label. Otherwise, write down the identifiers you could read."
+        },
+        {
+          "title": "What remains unconfirmed",
+          "body": "If you never see the run, report ‘Machining of our pump housings at this workshop: not confirmed.’ Matching records can link a batch to our order, but they don’t show that this machine cut those parts or that the next run will start on time."
+        }
+      ]
+    },
+    {
       "id": "next-step",
       "title": "Next step",
-      "body": "[Visit brief](/)"
+      "body": "[Visit brief](/) — Enter the factory address, list each question separately, add evidence requirements under More options and set the deposit deadline. Create and download your brief to send with the quote request."
     }
   ]
 }

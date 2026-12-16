@@ -21,7 +21,7 @@
         },
         {
           "title": "Check the job record",
-          "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch. Seeing pump housings being machined does not establish that they are for our order.\n\nIf the workshop uses an internal job number, ask the host to show how it links to our order reference. Record the number on the batch label and check whether it matches the number on the job sheet."
+          "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch.\n\nIf the workshop uses an internal job number, ask the host to show how it links to our order reference. Record the number on the batch label and check whether it matches the number on the job sheet."
         },
         {
           "title": "Access and evidence",
@@ -57,7 +57,7 @@
         },
         {
           "title": "What remains unconfirmed",
-          "body": "If you never see the run, report ‘Machining of our pump housings at this workshop: not confirmed.’ Matching records can link a batch to our order, but they don’t show that this machine cut those parts or that the next run will start on time."
+          "body": "If you never see the run, report ‘Machining of our pump housings at this workshop: not confirmed.’ Matching records don’t guarantee that the next run will start on time."
         }
       ]
     },

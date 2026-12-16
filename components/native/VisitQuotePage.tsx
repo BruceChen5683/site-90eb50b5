@@ -20,7 +20,7 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
             <tbody>{example.items?.map(item => (
               <tr key={item.title}>
                 <th scope="row">{item.title}</th>
-                <td>{item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}</td>
+                <td><div className="ss-flow">{item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}</div></td>
               </tr>
             ))}</tbody>
           </table>

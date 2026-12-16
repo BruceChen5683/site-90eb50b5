@@ -12,15 +12,15 @@
       "items": [
         {
           "title": "Workshop and arrival",
-          "body": "Workshop address: [building and street], [district], Ningbo, Zhejiang, China\n\nGate or entrance: [gate name or number]\n\nHost contact: [name and phone number]\n\nProposed visit date and time: [date and time]"
+          "body": "Workshop address: [building and street], [district], Ningbo, Zhejiang, China\n\nGate or entrance: [gate name or number]\n\nHost contact: [name and phone number]\n\nProposed visit date and time: [date and time]\n\nI will ask the host to arrange entry. Please tell me how far in advance the gate staff need the visitor’s name and whether the visitor needs to bring safety shoes or other protective equipment."
         },
         {
           "title": "Check the machining step",
-          "body": "Observe pump housing machining at the workshop and record the step you actually see."
+          "body": "Observe pump housing machining at the workshop and record the step you actually see. If the machine is idle, ask when the next batch is scheduled and whether the visit can be timed to see that run."
         },
         {
           "title": "Check the job record",
-          "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch. Seeing pump housings being machined does not establish that they are for our order."
+          "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch. Seeing pump housings being machined does not establish that they are for our order.\n\nIf the workshop uses an internal job number, ask the host to show how it links to our order reference. Record the number on the batch label and check whether it matches the number on the job sheet."
         },
         {
           "title": "Access and evidence",

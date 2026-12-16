@@ -20,7 +20,19 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i === 1}>
         {s.items && <Points items={s.items.map(x => ({ title: x.title, text: x.body }))} />}
         {s.id === "scope" && <a href="/china-factory-visit-quote/">Visit quote checklist</a>}
-        {s.steps && <Points ordered items={s.steps.map(x => ({ title: x.title, text: x.body }))} />}
+        {s.steps && (
+          <div className="desk-table ss-scroll">
+            <table aria-label={s.title}>
+              <thead><tr><th scope="col">Visit task</th><th scope="col">Example evidence and follow-up</th></tr></thead>
+              <tbody>{s.steps.map(step => (
+                <tr key={step.title}>
+                  <th scope="row">{step.title}</th>
+                  <td>{inline(step.body)}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+          </div>
+        )}
         {s.id === "visit-outcomes" && <a href="#visit-brief">{t.runBrief}</a>}
       </Section>
     );

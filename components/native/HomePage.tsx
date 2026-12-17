@@ -17,22 +17,14 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       );
     }
     return (
-      <Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i === 1}>
+      <Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={s.id === "visit-outcomes"}>
         {s.items && <Points items={s.items.map(x => ({ title: x.title, text: x.body }))} />}
         {s.id === "scope" && <a href="/china-factory-visit-quote/">Visit quote checklist</a>}
-        {s.steps && (
-          <div className="desk-table ss-scroll">
-            <table aria-label={s.title}>
-              <thead><tr><th scope="col">Visit task</th><th scope="col">Example evidence and follow-up</th></tr></thead>
-              <tbody>{s.steps.map(step => (
-                <tr key={step.title}>
-                  <th scope="row">{step.title}</th>
-                  <td>{inline(step.body)}</td>
-                </tr>
-              ))}</tbody>
-            </table>
-          </div>
-        )}
+        {s.steps && <Points items={s.steps.map(x => ({ title: x.title, text: inline(x.body) }))} />}
+        {s.id === 'visit-outcomes' && <figure>
+          <img src="/images/handoff-gap.png" alt="Two aligned bands separated by an open gap between observation and conclusion" loading="lazy" />
+          <figcaption>Seeing a coating line in use leaves one question open: will this workshop coat your brackets?</figcaption>
+        </figure>}
         {s.id === "visit-outcomes" && <a href="#visit-brief">{t.runBrief}</a>}
       </Section>
     );
@@ -41,9 +33,9 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     <>
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main-content">
-        <HeroTool title={content.h1}><VisitBrief t={t} /></HeroTool>
+        <HeroTool className="text-display" title={content.h1}><VisitBrief t={t} /></HeroTool>
         {sections}
-        <p><small>Last updated: <time dateTime="2026-12-13">December 13, 2026</time></small></p>
+        <p><small>Last updated: <time dateTime="2026-12-17">December 17, 2026</time></small></p>
       </main>
       <SiteFooter config={config} />
     </>

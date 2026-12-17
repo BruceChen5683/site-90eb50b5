@@ -17,9 +17,9 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
       <Section id={example.id} title={example.title} lead={instruction}>
         {request.map(line => <p key={line}>{line}</p>)}
         <div className="ss-cards" data-columns="1">
-          {example.items?.map(item => (
+          {example.items?.map((item, index) => (
             <div key={item.title}>
-              <div className="ss-sidebar">
+              <div className={index === 0 ? "ss-flow" : "ss-sidebar"}>
                 <div className="ss-flow"><h3>{item.title}</h3></div>
                 <div className="ss-flow">
                   {item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}
@@ -34,7 +34,14 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
       </Section>
       <Section id={update.id} title={update.title}>
         <p>{update.body}</p>
-        <RequestList section={update} />
+        <ul className="ss-flow">
+          {update.items?.map(item => (
+            <li key={item.title} className="ss-flow">
+              <strong>{item.title}</strong>
+              {item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}
+            </li>
+          ))}
+        </ul>
       </Section>
       <Section id={next.id} title={next.title}>
         <p>{inline(next.body)} · <a href="/pricing/">Visit quotes</a> · <a href="/sample-report/">Sample factory visit report</a></p>
@@ -42,17 +49,4 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
     </main>
     <SiteFooter config={config} />
   </>;
-}
-
-function RequestList({ section }: { section: (typeof guide.sections)[number] }) {
-  return (
-    <ul className="ss-flow">
-      {section.items?.map(item => (
-        <li key={item.title} className="ss-flow">
-          <strong>{item.title}</strong>
-          {item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}
-        </li>
-      ))}
-    </ul>
-  );
 }

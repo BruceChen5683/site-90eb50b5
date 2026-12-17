@@ -40,9 +40,27 @@
       ]
     },
     {
+      "id": "workshop-location",
+      "title": "What if the registered office and workshop differ?",
+      "body": "For China supplier verification, keep both addresses. Enter the production site under Factory address and put the registered office in More options with your reference material. A different address alone tells you neither who runs the line nor whether the supplier uses it.",
+      "steps": [{"title":"See onsite","body":"Which building and unit house the coating line? Note the gate number and copy the Chinese name on the workshop sign. If access stops at reception, record that limit."}]
+    },
+    {
+      "id": "workshop-operator",
+      "title": "Which company runs this workshop?",
+      "body": "A China factory verification visit can start with the name on the door. For a China supplier check, also compare the seller on your quotation with the operator named by the host. Look up the Chinese legal name and unified social credit code in the [National Enterprise Credit Information Publicity System](https://www.gsxt.gov.cn/). For a Hong Kong seller, use the [Companies Registry](https://www.cr.gov.hk/en/home/index.htm) instead.",
+      "steps": [{"title":"Ask the host","body":"Who employs the coating team, and how is that company connected to the seller on our quotation? Record the speaker’s name and role. If the host names a subcontractor, ask which steps it handles."}]
+    },
+    {
+      "id": "order-trace",
+      "title": "What ties this site to my order?",
+      "body": "Before a deposit, your order may not have a batch number yet. For China supplier verification at this stage, ask for a production plan that names the workshop. A similar product on the line shows what the site can make, not where your order will be made. For broader checks beyond the visit, see the [International Trade Administration’s due diligence guidance](https://www.trade.gov/conducting-due-diligence).",
+      "steps": [{"title":"Compare records","body":"Does the plan list quotation Q-184, bracket B12 and drawing revision C? Copy each matching reference and flag missing ones. If no plan exists, ask when the seller can supply one."}]
+    },
+    {
       "id": "visit-outcomes",
       "title": "What counts as evidence?",
-      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. These are simulated examples, not a report from a factory.",
+      "body": "In More options, choose the evidence you want for each question. Leave a choice pending if you do not yet know what the host can show. For a China supplier verification checklist you can share, select Create visit brief, then Download text brief. These are simulated examples, not a report from a factory.",
       "steps": [
         {
           "title": "Ask to see the coating line",

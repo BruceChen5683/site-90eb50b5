@@ -4,7 +4,7 @@
   "h1": "What to include in a factory visit quote request",
   "heroText": "Already chosen a factory and know whom to ask for a quote? Before you send the request, check that it covers:\n\n- The workshop address and exact entrance\n- Who will arrange site access\n- What the visitor should check\n- What evidence the visitor may collect\n- When you need the findings",
   "ctas": [],
-  "updated": "Last updated: 16 December 2026",
+  "updated": "Last updated: 17 December 2026",
   "sections": [
     {
       "id": "illustrative-enquiry",
@@ -22,6 +22,17 @@
         {
           "title": "Check the job record",
           "body": "Compare our order reference [order reference] and drawing revision [revision] with the workshop’s job record. Note any mismatch.\n\nIf the workshop uses an internal job number, ask the host to show how it links to our order reference. Record the number on the batch label and check whether it matches the number on the job sheet."
+        },
+        {
+          "title": "Optional: Can the material certificate be traced to this batch?",
+          "body": "For the pump housings on our order, please record the identifiers at each step.",
+          "trace": [
+            ["Batch tag", "Read the batch number on the housing tray."],
+            ["Production record", "Find that batch number and note the heat number listed for the metal used."],
+            ["Material certificate", "Check that the certificate shows the same heat number as the production record."]
+          ],
+          "outcome": "If any link is missing or inconsistent, mark the material trace ‘unconfirmed’. Say which record was unavailable or which numbers differed.",
+          "handoff": "In the [visit brief](/#visit-brief), add this question on its own line: Can you match the pump housing batch tag to the production record and the heat number on the material certificate? Under More options, select Compare records for this question. Create the brief and download it as a text file."
         },
         {
           "title": "Access and evidence",

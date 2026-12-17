@@ -19,10 +19,22 @@ export default function VisitQuotePage({ route, config }: NativeRouteProps) {
         <div className="ss-cards" data-columns="1">
           {example.items?.map((item, index) => (
             <div key={item.title}>
-              <div className={index === 0 ? "ss-flow" : "ss-sidebar"}>
+              <div className={index === 0 || item.trace ? "ss-flow" : "ss-sidebar"}>
                 <div className="ss-flow"><h3>{item.title}</h3></div>
                 <div className="ss-flow">
                   {item.body.split('\n\n').map(line => <p key={line}>{line}</p>)}
+                  {item.trace && <>
+                    <div className="ss-scroll">
+                      <table>
+                        <thead><tr><th scope="col">Evidence</th><th scope="col">What to check</th></tr></thead>
+                        <tbody>{item.trace.map(([source, check]) => (
+                          <tr key={source}><th scope="row">{source}</th><td>{check}</td></tr>
+                        ))}</tbody>
+                      </table>
+                    </div>
+                    <p>{item.outcome}</p>
+                    <p>{inline(item.handoff)}</p>
+                  </>}
                 </div>
               </div>
             </div>
